@@ -109,9 +109,13 @@
       [
         "2026-11-28",
         620
+      ],
+      [
+        "2026-11-29",
+        621
       ]
     ],
-    "stars": 620
+    "stars": 621
   },
   "AbdelStark/bicameral": {
     "desc": "Hybrid coding harness: System 2 writes, System 1 (Jev) runs reflexes.",
@@ -222,6 +226,10 @@
       ],
       [
         "2026-11-28",
+        8
+      ],
+      [
+        "2026-11-29",
         8
       ]
     ],
@@ -337,6 +345,10 @@
       [
         "2026-11-28",
         8
+      ],
+      [
+        "2026-11-29",
+        8
       ]
     ],
     "stars": 8
@@ -451,9 +463,13 @@
       [
         "2026-11-28",
         738
+      ],
+      [
+        "2026-11-29",
+        748
       ]
     ],
-    "stars": 738
+    "stars": 748
   },
   "AntonioCoppe/jev-harness": {
     "desc": "Decision harness for TypeSafe Jev — confidence gates, shadow mode, recipes, and evals. Claude CLI 48.9s → Jev 1.3s on the same row-filter job.",
@@ -564,6 +580,10 @@
       ],
       [
         "2026-11-28",
+        15
+      ],
+      [
+        "2026-11-29",
         15
       ]
     ],
@@ -679,6 +699,10 @@
       [
         "2026-11-28",
         7
+      ],
+      [
+        "2026-11-29",
+        7
       ]
     ],
     "stars": 7
@@ -792,6 +816,10 @@
       ],
       [
         "2026-11-28",
+        342
+      ],
+      [
+        "2026-11-29",
         342
       ]
     ],
@@ -907,6 +935,10 @@
       [
         "2026-11-28",
         3
+      ],
+      [
+        "2026-11-29",
+        3
       ]
     ],
     "stars": 3
@@ -1021,9 +1053,13 @@
       [
         "2026-11-28",
         39142
+      ],
+      [
+        "2026-11-29",
+        39289
       ]
     ],
-    "stars": 39142
+    "stars": 39289
   },
   "HarnessRouter/SystemOneHarness": {
     "desc": "The System One harness for System One models. Run Jev and other System One models locally or directly on HarnessRouter.ai.",
@@ -1034,6 +1070,10 @@
       ],
       [
         "2026-11-28",
+        213
+      ],
+      [
+        "2026-11-29",
         213
       ]
     ],
@@ -1049,9 +1089,13 @@
       [
         "2026-11-28",
         4588
+      ],
+      [
+        "2026-11-29",
+        4601
       ]
     ],
-    "stars": 4588
+    "stars": 4601
   },
   "JoacoMarc/jev-harness-router": {
     "desc": "Per-turn router for agent harnesses: one 350ms Jev call picks the model tier, effort, tools and skill, behind a hard deadline with a regex fallback. Claude Agent SDK adapter included.",
@@ -1162,6 +1206,10 @@
       ],
       [
         "2026-11-28",
+        4
+      ],
+      [
+        "2026-11-29",
         4
       ]
     ],
@@ -1277,6 +1325,10 @@
       [
         "2026-11-28",
         940
+      ],
+      [
+        "2026-11-29",
+        940
       ]
     ],
     "stars": 940
@@ -1391,9 +1443,13 @@
       [
         "2026-11-28",
         289
+      ],
+      [
+        "2026-11-29",
+        290
       ]
     ],
-    "stars": 289
+    "stars": 290
   },
   "PPRAMANIK62/yc-jev-bench": {
     "desc": "Can Jev replace an LLM reranker? A benchmark of TypeSafe's Jev vs Claude Haiku and BGE on natural-language search over all 6,245 YC companies, with a live search demo.",
@@ -1505,6 +1561,10 @@
       [
         "2026-11-28",
         1
+      ],
+      [
+        "2026-11-29",
+        1
       ]
     ],
     "stars": 1
@@ -1554,6 +1614,10 @@
       ],
       [
         "2026-11-28",
+        143
+      ],
+      [
+        "2026-11-29",
         143
       ]
     ],
@@ -1669,6 +1733,10 @@
       [
         "2026-11-28",
         111
+      ],
+      [
+        "2026-11-29",
+        111
       ]
     ],
     "stars": 111
@@ -1782,6 +1850,10 @@
       ],
       [
         "2026-11-28",
+        1
+      ],
+      [
+        "2026-11-29",
         1
       ]
     ],
@@ -1897,6 +1969,10 @@
       [
         "2026-11-28",
         305
+      ],
+      [
+        "2026-11-29",
+        305
       ]
     ],
     "stars": 305
@@ -2011,9 +2087,13 @@
       [
         "2026-11-28",
         147
+      ],
+      [
+        "2026-11-29",
+        153
       ]
     ],
-    "stars": 147
+    "stars": 153
   },
   "StartLuxLabs/Startlux-Decision": {
     "desc": "Open decision models from 0.8B to 27B: a calibrated probability for every option in one pass, and a short thought only when unsure. Engine for vLLM, llama.cpp and MLX.",
@@ -2125,9 +2205,13 @@
       [
         "2026-11-28",
         1805
+      ],
+      [
+        "2026-11-29",
+        1811
       ]
     ],
-    "stars": 1805
+    "stars": 1811
   },
   "TauricResearch/TradingAgents": {
     "desc": "TradingAgents: Towards Agentic Finance Research",
@@ -2239,9 +2323,13 @@
       [
         "2026-11-28",
         124000
+      ],
+      [
+        "2026-11-29",
+        124105
       ]
     ],
-    "stars": 124000
+    "stars": 124105
   },
   "TypeSafeAI/jev-harness": {
     "desc": "A custom coding harness for TypeSafe AI's Jev: an LLM proposes, Jev answers narrow questions, code decides, every step leaves a receipt.",
@@ -2352,6 +2440,10 @@
       ],
       [
         "2026-11-28",
+        43
+      ],
+      [
+        "2026-11-29",
         43
       ]
     ],
@@ -2467,6 +2559,10 @@
       [
         "2026-11-28",
         1
+      ],
+      [
+        "2026-11-29",
+        1
       ]
     ],
     "stars": 1
@@ -2516,6 +2612,10 @@
       ],
       [
         "2026-11-28",
+        12
+      ],
+      [
+        "2026-11-29",
         12
       ]
     ],
@@ -2631,6 +2731,10 @@
       [
         "2026-11-28",
         8
+      ],
+      [
+        "2026-11-29",
+        8
       ]
     ],
     "stars": 8
@@ -2745,6 +2849,10 @@
       [
         "2026-11-28",
         2
+      ],
+      [
+        "2026-11-29",
+        2
       ]
     ],
     "stars": 2
@@ -2794,6 +2902,10 @@
       ],
       [
         "2026-11-28",
+        5
+      ],
+      [
+        "2026-11-29",
         5
       ]
     ],
@@ -2845,6 +2957,10 @@
       [
         "2026-11-28",
         68
+      ],
+      [
+        "2026-11-29",
+        68
       ]
     ],
     "stars": 68
@@ -2891,9 +3007,13 @@
       [
         "2026-11-28",
         38277
+      ],
+      [
+        "2026-11-29",
+        38312
       ]
     ],
-    "stars": 38277
+    "stars": 38312
   },
   "ai-ecoverse/jev-omni.js": {
     "desc": "Jev-Omni multimodal decision classifier in the browser: WebGPU via onnxruntime-web",
@@ -3004,6 +3124,10 @@
       ],
       [
         "2026-11-28",
+        2
+      ],
+      [
+        "2026-11-29",
         2
       ]
     ],
@@ -3119,6 +3243,10 @@
       [
         "2026-11-28",
         22
+      ],
+      [
+        "2026-11-29",
+        22
       ]
     ],
     "stars": 22
@@ -3233,6 +3361,10 @@
       [
         "2026-11-28",
         601
+      ],
+      [
+        "2026-11-29",
+        601
       ]
     ],
     "stars": 601
@@ -3283,6 +3415,10 @@
       [
         "2026-11-28",
         4
+      ],
+      [
+        "2026-11-29",
+        4
       ]
     ],
     "stars": 4
@@ -3296,6 +3432,10 @@
       ],
       [
         "2026-11-28",
+        0
+      ],
+      [
+        "2026-11-29",
         0
       ]
     ],
@@ -3411,6 +3551,10 @@
       [
         "2026-11-28",
         334
+      ],
+      [
+        "2026-11-29",
+        334
       ]
     ],
     "stars": 334
@@ -3524,6 +3668,10 @@
       ],
       [
         "2026-11-28",
+        20
+      ],
+      [
+        "2026-11-29",
         20
       ]
     ],
@@ -3639,6 +3787,10 @@
       [
         "2026-11-28",
         1
+      ],
+      [
+        "2026-11-29",
+        1
       ]
     ],
     "stars": 1
@@ -3753,6 +3905,10 @@
       [
         "2026-11-28",
         234
+      ],
+      [
+        "2026-11-29",
+        234
       ]
     ],
     "stars": 234
@@ -3811,6 +3967,10 @@
       [
         "2026-11-28",
         3
+      ],
+      [
+        "2026-11-29",
+        3
       ]
     ],
     "stars": 3
@@ -3860,6 +4020,10 @@
       ],
       [
         "2026-11-28",
+        356
+      ],
+      [
+        "2026-11-29",
         356
       ]
     ],
@@ -3975,9 +4139,13 @@
       [
         "2026-11-28",
         1111
+      ],
+      [
+        "2026-11-29",
+        1114
       ]
     ],
-    "stars": 1111
+    "stars": 1114
   },
   "hotchpotch/jev-reranker": {
     "desc": "Jev-powered relevance filtering and reranking for RAG in Python.",
@@ -4088,6 +4256,10 @@
       ],
       [
         "2026-11-28",
+        60
+      ],
+      [
+        "2026-11-29",
         60
       ]
     ],
@@ -4277,6 +4449,10 @@
       [
         "2026-11-28",
         605
+      ],
+      [
+        "2026-11-29",
+        605
       ]
     ],
     "stars": 605
@@ -4391,9 +4567,13 @@
       [
         "2026-11-28",
         283
+      ],
+      [
+        "2026-11-29",
+        285
       ]
     ],
-    "stars": 283
+    "stars": 285
   },
   "logicrw/awesome-jev-projects": {
     "desc": "Awesome Jev: source-backed open-source ecosystem radar, plain-language project discovery, and automatic GitHub sync",
@@ -4504,6 +4684,10 @@
       ],
       [
         "2026-11-28",
+        744
+      ],
+      [
+        "2026-11-29",
         744
       ]
     ],
@@ -4619,6 +4803,10 @@
       [
         "2026-11-28",
         36
+      ],
+      [
+        "2026-11-29",
+        36
       ]
     ],
     "stars": 36
@@ -4733,9 +4921,13 @@
       [
         "2026-11-28",
         979
+      ],
+      [
+        "2026-11-29",
+        986
       ]
     ],
-    "stars": 979
+    "stars": 986
   },
   "qybaihe/mu": {
     "desc": "mu (μ): most of what a coding agent decides isn't code. mu hands 40 kinds of yes/no calls to a small model: fewer wasted tokens, fewer approvals on autopilot, fewer runs that stop halfway. Built on pi.",
@@ -4791,9 +4983,13 @@
       [
         "2026-11-28",
         622
+      ],
+      [
+        "2026-11-29",
+        625
       ]
     ],
-    "stars": 622
+    "stars": 625
   },
   "sgstq0811/VerdictAD-Jev-AD": {
     "desc": "Jev for Anomaly Detection: Training-Free Few-Shot Industrial Anomaly Detection via Decision-Guided Refinement (VerdictAD).",
@@ -4848,6 +5044,10 @@
       ],
       [
         "2026-11-28",
+        19
+      ],
+      [
+        "2026-11-29",
         19
       ]
     ],
@@ -4963,6 +5163,10 @@
       [
         "2026-11-28",
         22
+      ],
+      [
+        "2026-11-29",
+        22
       ]
     ],
     "stars": 22
@@ -5076,6 +5280,10 @@
       ],
       [
         "2026-11-28",
+        67
+      ],
+      [
+        "2026-11-29",
         67
       ]
     ],
@@ -5191,9 +5399,13 @@
       [
         "2026-11-28",
         32
+      ],
+      [
+        "2026-11-29",
+        33
       ]
     ],
-    "stars": 32
+    "stars": 33
   },
   "tinnel123666888/OmniJev": {
     "desc": "",
@@ -5304,6 +5516,10 @@
       ],
       [
         "2026-11-28",
+        178
+      ],
+      [
+        "2026-11-29",
         178
       ]
     ],
@@ -5419,9 +5635,13 @@
       [
         "2026-11-28",
         2928
+      ],
+      [
+        "2026-11-29",
+        2929
       ]
     ],
-    "stars": 2928
+    "stars": 2929
   },
   "typesafe-ai/system-one-adapter-python": {
     "desc": "Drop-in TypeSafeClient replacement backed by LLM APIs",
@@ -5532,6 +5752,10 @@
       ],
       [
         "2026-11-28",
+        410
+      ],
+      [
+        "2026-11-29",
         410
       ]
     ],
@@ -5647,9 +5871,13 @@
       [
         "2026-11-28",
         288
+      ],
+      [
+        "2026-11-29",
+        289
       ]
     ],
-    "stars": 288
+    "stars": 289
   },
   "typesafe-ai/typesafe-sdk-python": {
     "desc": "The official Python library for the TypeSafe API",
@@ -5760,6 +5988,10 @@
       ],
       [
         "2026-11-28",
+        317
+      ],
+      [
+        "2026-11-29",
         317
       ]
     ],
@@ -5875,9 +6107,13 @@
       [
         "2026-11-28",
         537
+      ],
+      [
+        "2026-11-29",
+        531
       ]
     ],
-    "stars": 537
+    "stars": 531
   },
   "vicfei/awesome-ai-quant": {
     "desc": "The bridge from AI engineering to quantitative finance: trading agents, factor mining with LLMs, decision models in markets, tabular FMs for finance — with the AI-native perspective. 量化金融 × AI Agent. EN/中文.",
@@ -5988,6 +6224,10 @@
       ],
       [
         "2026-11-28",
+        1
+      ],
+      [
+        "2026-11-29",
         1
       ]
     ],
@@ -6103,6 +6343,10 @@
       [
         "2026-11-28",
         0
+      ],
+      [
+        "2026-11-29",
+        0
       ]
     ],
     "stars": 0
@@ -6217,6 +6461,10 @@
       [
         "2026-11-28",
         0
+      ],
+      [
+        "2026-11-29",
+        0
       ]
     ],
     "stars": 0
@@ -6330,6 +6578,10 @@
       ],
       [
         "2026-11-28",
+        0
+      ],
+      [
+        "2026-11-29",
         0
       ]
     ],
@@ -6455,9 +6707,13 @@
       [
         "2026-11-28",
         64880
+      ],
+      [
+        "2026-11-29",
+        64900
       ]
     ],
-    "stars": 64880
+    "stars": 64900
   },
   "vllm-project/semantic-router": {
     "desc": "An open, programmable decision layer for models and compute.",
@@ -6569,9 +6825,13 @@
       [
         "2026-11-28",
         6560
+      ],
+      [
+        "2026-11-29",
+        6580
       ]
     ],
-    "stars": 6560
+    "stars": 6580
   },
   "walidboulanouar/awesome-jev-use-cases": {
     "desc": "Awesome list of TypeSafe AI Jev use cases: 74 demos ranked by likes, 150+ GitHub repos, limits, cost and API examples. CC0",
@@ -6682,6 +6942,10 @@
       ],
       [
         "2026-11-28",
+        500
+      ],
+      [
+        "2026-11-29",
         500
       ]
     ],
@@ -6797,6 +7061,10 @@
       [
         "2026-11-28",
         6
+      ],
+      [
+        "2026-11-29",
+        6
       ]
     ],
     "stars": 6
@@ -6910,6 +7178,10 @@
       ],
       [
         "2026-11-28",
+        688
+      ],
+      [
+        "2026-11-29",
         688
       ]
     ],
@@ -7025,6 +7297,10 @@
       [
         "2026-11-28",
         8
+      ],
+      [
+        "2026-11-29",
+        8
       ]
     ],
     "stars": 8
@@ -7139,9 +7415,13 @@
       [
         "2026-11-28",
         2648
+      ],
+      [
+        "2026-11-29",
+        2653
       ]
     ],
-    "stars": 2648
+    "stars": 2653
   },
   "yzfly/awesome-jev-zh": {
     "desc": "Jev / TypeSafe System One 中文精选列表：官方资料、SDK、爆款应用、Agent 工具、开源复现与独立评测，附中文上手指南，每日自动收录 GitHub 热门项目。",
@@ -7252,6 +7532,10 @@
       ],
       [
         "2026-11-28",
+        97
+      ],
+      [
+        "2026-11-29",
         97
       ]
     ],
