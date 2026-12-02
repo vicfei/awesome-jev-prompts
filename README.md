@@ -266,6 +266,27 @@ No universal decision model exists: engines are sized for speed, and size bounds
 
 **The open slot** — no independent cross-engine comparison exists for *this* scenario yet: HarnessJevBench is vendor-run and the aggregate indices don't slice it. The scenario-leaderboard program below is chartered to fill it.
 
+### Card 2 — Model-gateway routing
+
+**The decisions.** Before any model is called: which tier handles this request (light / standard / frontier), which backend, which compute. One Choice question per request at the gateway, optionally a canary Noul (cacheable? safe to downgrade?). This is the seat [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) productized — a programmable decision layer for models and compute — and it ships its own decision-model family for it ([d3 / vllm-sr](https://huggingface.co/vllm-sr)).
+
+**What the scenario demands**
+- **Latency** — the gate is *pure added critical path*, before any model call, at full-site QPS; budget single-digit to low-tens of milliseconds.
+- **Cost** — per-request × total volume: local small models beat per-token APIs at gateway scale.
+- **Calibration over accuracy** — tier-splitting is a threshold on probabilities; how much traffic safely downgrades *is* the cost saved, and mis-route rate is the quality metric.
+- **Stability** — boundary requests flip-flopping tiers is its own failure: add hysteresis; deterministic direct-readout engines help.
+
+**Evidence so far**
+
+| Engine | Signal | Source |
+|---|---|---|
+| d3 family (vllm-sr) | purpose-built for this exact seat by the gateway project; measured params (HF safetensors, 2026-11-27): pico **153M** (ONNX) · lite 853M · mini **4.54B** (multimodal, Qwen3.5-4B base) · flash **8.39B** — *larger than mini: "flash" is a tuning direction, not a size tier* · d3 & ultra both **26.09B**; no official GGUF yet → GPU serving (BF16 VRAM: mini≈9G, flash≈17G, d3≈52G); free endpoint decision.vllm-sr.ai | [HF org](https://huggingface.co/vllm-sr) |
+| Clef-flash | ~38.8 ms median; Apache-2.0, native on Workers AI — built by an edge company for edge decisions | [launch notes](https://blog.cloudflare.com/clef-decision-models) |
+| THX-01 (322M) | ~10 ms one forward pass; `pip install thx01` — CPU/edge self-host | [model card](https://huggingface.co/doofz/THX-01) |
+| Jev (hosted) | 92 ms/task — fine for low-frequency internal routing, too slow for the hot path | [Artificial Analysis](https://artificialanalysis.ai/decision-models/jev-1-14) |
+
+Reality check on sizing: gateway hot paths usually choose between "mini-class on GPU" or "pico-class on CPU" — the middle tiers see little use. Acceptance numbers to watch: routing-latency p95, mis-route rate (backtest on history with after-the-fact quality labels), cost saved. Ship behind shadow mode first.
+
 ### The scenario-leaderboard program
 
 Cards organize the evidence; suites settle it. One scenario = one suite = a held-out test set + a runner + a leaderboard, reporting the same mandatory columns everywhere: **accuracy · ECE + Brier · p50/p95 latency · $ per 1k decisions**.

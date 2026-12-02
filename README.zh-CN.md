@@ -192,6 +192,27 @@ Jev 返回的是**类型化答案**——**Choice**（选择）、**Score**（�
 
 **空位**——该场景尚无独立的跨引擎对比：HarnessJevBench 是厂商自建，聚合指数不做场景切片。下面的场景榜单程序就是为填这个空而立项。
 
+### 卡 2——模型网关分流
+
+**要做的判断。** 任何模型被调用之前：这个请求交给哪一档（轻/标准/旗舰）、哪个后端、哪份算力。网关上每个请求一道 Choice，可加一道金丝雀 Noul（可缓存？可安全降档？）。这是 [vLLM Semantic Router](https://github.com/vllm-project/semantic-router) 产品化的位置——"面向模型与算力的可编程决策层"——且自带决策模型家族（[d3 / vllm-sr](https://huggingface.co/vllm-sr)）。
+
+**这个场景要什么**
+- **延迟**——门是*纯增加的关键路径*，任何模型调用之前、全站 QPS 规模；预算个位数到十几毫秒。
+- **成本**——单次 × 全站流量：这个量级上本地小模型胜过按 token 计费的 API。
+- **校准优先于准确率**——分档是对概率切阈值；"多少流量能被安全降档"*就是*省下的钱，错路由率是质量指标。
+- **稳定性**——边界请求在档位间抖动是独立失效：加迟滞；直读式引擎的确定性有帮助。
+
+**现有证据**
+
+| 引擎 | 信号 | 来源 |
+|---|---|---|
+| d3 家族（vllm-sr） | 网关项目为本场景自练；实测参数量（HF safetensors，2026-11-27）：pico **153M**（ONNX）· lite 853M · mini **4.54B**（多模态，Qwen3.5-4B 底座）· flash **8.39B**——*大于 mini："flash" 是调优方向不是尺寸档*· d3 与 ultra 均 **26.09B**；官方尚无 GGUF → GPU 服务（BF16 显存：mini≈9G、flash≈17G、d3≈52G）；免费端点 decision.vllm-sr.ai | [HF 组织页](https://huggingface.co/vllm-sr) |
+| Clef-flash | 中位 ~38.8 ms；Apache-2.0、原生跑 Workers AI——边缘公司为边缘决策而造 | [发布公告](https://blog.cloudflare.com/clef-decision-models) |
+| THX-01（322M） | 单次前向 ~10 ms；`pip install thx01`——CPU/边缘自建 | [模型卡](https://huggingface.co/doofz/THX-01) |
+| Jev（托管） | 92 ms/任务——低频内部路由可用，热路径太慢 | [Artificial Analysis](https://artificialanalysis.ai/decision-models/jev-1-14) |
+
+尺寸现实：网关热路径的真实选项通常是"mini 级 GPU 或 pico 级 CPU"二选一，中间档少人用。验收盯三个数：路由延迟 p95、错路由率（历史回测+事后质量标注）、成本节省。上线先影子模式。
+
 ### 场景榜单程序
 
 场景卡负责组织证据；suite 负责裁决。一个场景 = 一个 suite = held-out 测试集 + runner + 榜单，所有 suite 强制同构四列：**准确率 · ECE + Brier · p50/p95 延迟 · 每千次决策 $**。
