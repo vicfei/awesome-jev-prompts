@@ -61,6 +61,16 @@ A "System One" model (the fast-thinking reference is Kahneman's): unstructured s
 | **Score** | `instructions` + `criteria` as an **ordered** rubric list | probability-weighted `score` (can land between levels), `legend`, `probabilities`, `confidence` |
 | **Noul** | `instructions` | `noul`: probability the statement is true, 0–1 |
 
+Coming from ML? The same primitives as task shapes:
+
+| Primitive | Closest classic task | The difference that matters |
+|---|---|---|
+| **Choice** | single-label classification | the label space is written per question with zero training, and the full distribution comes back — answering, not recognizing |
+| **Noul** | binary classification (probability output) | the true/false boundary lives in the question wording; pair the probability with a threshold |
+| **Score** | **ordinal regression**, not multi-class | probability-weighting across the rubric lands between levels (a 2.1 is legal); taking argmax throws that away |
+
+Traditional classifiers improve through training data and feature engineering; typed decision models improve through **question design** — question design is this field's feature engineering. (For when you do train one, see the [Training landscape](#training-landscape--the-five-stage-loop).)
+
 Quick facts (as of Jev 1.14 — verify against [docs](https://docs.typesafe.ai/models)):
 
 | | |
@@ -71,6 +81,18 @@ Quick facts (as of Jev 1.14 — verify against [docs](https://docs.typesafe.ai/m
 | Context | 64k tokens per request (32k state + longest question) |
 | Limits | 250k tokens/sec; 1,200 requests/min |
 | Modality | Text only (Jev proper) — multimodal System One variants exist, see [Ecosystem notes](#ecosystem-notes) |
+
+### Why deterministic?
+
+Same input, same engine version, same distribution — every time. Chat models are non-deterministic because randomness lives in **decoding** (sampling a token at every step); a decision model on the direct-readout route has no decoding step at all. One forward pass → read the candidate logits → softmax → **the distribution itself is the return value** — nothing gets sampled out of `{a: 0.93, b: 0.05}`. Softmax over the same logits gives the same probability, exactly as the same features give the same probability in logistic regression. (A `temperature` of 1 on a decision endpoint is normalization, not a sampling knob.)
+
+Three limits keep this honest:
+
+1. "Same" means a **pinned engine version** — aliases drift, which is [anti-pattern #7](categories/anti-patterns.md#7-trusting-jev-latest-on-threshold-sensitive-paths).
+2. It does **not** transfer across engines — calibration drifts, so thresholds never port between engines (see the [Engine Cookbook](#ask-the-same-question-on-every-engine)).
+3. Engines with thinking steps (e.g. StartLux AutoThink) are not strictly deterministic.
+
+Gatekeepers need this property: thresholds only mean something against a stable distribution; audits can replay a decision; question wording can be regression-tested.
 
 ## Quick start
 
