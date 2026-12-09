@@ -2,7 +2,7 @@
 
 > A curated library of 63 question patterns, anti-patterns, and calibration notes for typed decision models — Jev and every System One-compatible engine (Clef, StartLux, d3, SGLang). Question design is the prompt engineering of typed decisions — and question wording is the portable part.
 
-Facts: Jev 1.14 is the latest release; POST https://api.typesafe.ai/v1/systemone, $0.042/1M input tokens (output free), 64k context (32k state + longest question), 250k tokens/sec, 1,200 req/min, text-only. Multiple compatible engines exist: Clef (Cloudflare, Apache-2.0), StartLux (open weights, free 27B hosting), SGLang /v1/decisions (any Jinja-template chat model), vllm-jev (local, 24+ open checkpoints). Core rule: questions describe judgments; code owns composition, thresholds, and side effects.
+Facts: Jev 1.14 is the latest release; POST https://api.typesafe.ai/v1/systemone, $0.042/1M input tokens (output free), 64k context (32k state + longest question), 250k tokens/sec, 1,200 req/min, text-only. Multiple compatible engines exist: Clef (Cloudflare, Apache-2.0), StartLux (open weights, free 27B hosting), SGLang /v1/decisions (any Jinja-template chat model), vllm-jev (local, 24+ open checkpoints). Core rule: questions describe judgments; code owns composition, thresholds, and side effects. Determinism: same input + same pinned engine version → same distribution (no decoding step; softmax over the same logits) — thresholds and audits depend on it; it does not port across engines.
 
 ## Tools
 
