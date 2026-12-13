@@ -3,10 +3,6 @@
     "desc": "Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.",
     "hist": [
       [
-        "2026-11-07",
-        615
-      ],
-      [
         "2026-11-08",
         615
       ],
@@ -141,6 +137,10 @@
       [
         "2026-12-12",
         624
+      ],
+      [
+        "2026-12-13",
+        624
       ]
     ],
     "stars": 624
@@ -148,10 +148,6 @@
   "AbdelStark/bicameral": {
     "desc": "Hybrid coding harness: System 2 writes, System 1 (Jev) runs reflexes.",
     "hist": [
-      [
-        "2026-11-07",
-        8
-      ],
       [
         "2026-11-08",
         8
@@ -287,6 +283,10 @@
       [
         "2026-12-12",
         8
+      ],
+      [
+        "2026-12-13",
+        8
       ]
     ],
     "stars": 8
@@ -294,10 +294,6 @@
   "Anil-matcha/awesome-jev-by-typesafe": {
     "desc": "Evidence-backed use cases, patterns, prompts, and starter code for TypeSafe Jev — a System One model for fast, typed, confidence-aware decisions in software.",
     "hist": [
-      [
-        "2026-11-07",
-        3
-      ],
       [
         "2026-11-08",
         3
@@ -433,6 +429,10 @@
       [
         "2026-12-12",
         9
+      ],
+      [
+        "2026-12-13",
+        9
       ]
     ],
     "stars": 9
@@ -440,10 +440,6 @@
   "AnotiaWang/awesome-decision-models": {
     "desc": "A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers.",
     "hist": [
-      [
-        "2026-11-07",
-        696
-      ],
       [
         "2026-11-08",
         698
@@ -579,6 +575,10 @@
       [
         "2026-12-12",
         778
+      ],
+      [
+        "2026-12-13",
+        778
       ]
     ],
     "stars": 778
@@ -586,10 +586,6 @@
   "AntonioCoppe/jev-harness": {
     "desc": "Decision harness for TypeSafe Jev — confidence gates, shadow mode, recipes, and evals. Claude CLI 48.9s → Jev 1.3s on the same row-filter job.",
     "hist": [
-      [
-        "2026-11-07",
-        15
-      ],
       [
         "2026-11-08",
         15
@@ -724,6 +720,10 @@
       ],
       [
         "2026-12-12",
+        15
+      ],
+      [
+        "2026-12-13",
         15
       ]
     ],
@@ -733,10 +733,6 @@
     "desc": "A coding agent that filters every tool result through Jev before the model sees it, with an A/B harness measuring pass@1 and cost against the unfiltered control",
     "hist": [
       [
-        "2026-11-07",
-        6
-      ],
-      [
         "2026-11-08",
         6
       ],
@@ -871,6 +867,10 @@
       [
         "2026-12-12",
         7
+      ],
+      [
+        "2026-12-13",
+        7
       ]
     ],
     "stars": 7
@@ -878,10 +878,6 @@
   "FBddcz/embodied-jev": {
     "desc": "EmbodiedJev: MuJoCo robot decision workbench with MiniCPM5-2B, Jev and compatible model APIs",
     "hist": [
-      [
-        "2026-11-07",
-        334
-      ],
       [
         "2026-11-08",
         334
@@ -1017,6 +1013,10 @@
       [
         "2026-12-12",
         346
+      ],
+      [
+        "2026-12-13",
+        346
       ]
     ],
     "stars": 346
@@ -1024,10 +1024,6 @@
   "Gaurav-Gosain/jev-sec-bench": {
     "desc": "Blind security benchmarks for Jev, TypeSafe's System One model: prompt injection and vulnerable code detection, built on jev-go",
     "hist": [
-      [
-        "2026-11-07",
-        3
-      ],
       [
         "2026-11-08",
         3
@@ -1163,6 +1159,10 @@
       [
         "2026-12-12",
         3
+      ],
+      [
+        "2026-12-13",
+        3
       ]
     ],
     "stars": 3
@@ -1170,10 +1170,6 @@
   "HKUDS/Vibe-Trading": {
     "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
     "hist": [
-      [
-        "2026-11-07",
-        37813
-      ],
       [
         "2026-11-08",
         37875
@@ -1309,9 +1305,13 @@
       [
         "2026-12-12",
         39992
+      ],
+      [
+        "2026-12-13",
+        40032
       ]
     ],
-    "stars": 39992
+    "stars": 40032
   },
   "HarnessRouter/SystemOneHarness": {
     "desc": "The System One harness for System One models. Run Jev and other System One models locally or directly on HarnessRouter.ai.",
@@ -1374,6 +1374,10 @@
       ],
       [
         "2026-12-12",
+        212
+      ],
+      [
+        "2026-12-13",
         212
       ]
     ],
@@ -1441,17 +1445,17 @@
       [
         "2026-12-12",
         4675
+      ],
+      [
+        "2026-12-13",
+        4678
       ]
     ],
-    "stars": 4675
+    "stars": 4678
   },
   "JoacoMarc/jev-harness-router": {
     "desc": "Per-turn router for agent harnesses: one 350ms Jev call picks the model tier, effort, tools and skill, behind a hard deadline with a regex fallback. Claude Agent SDK adapter included.",
     "hist": [
-      [
-        "2026-11-07",
-        4
-      ],
       [
         "2026-11-08",
         4
@@ -1587,6 +1591,10 @@
       [
         "2026-12-12",
         5
+      ],
+      [
+        "2026-12-13",
+        5
       ]
     ],
     "stars": 5
@@ -1594,10 +1602,6 @@
   "Liuziyu77/Valen": {
     "desc": "Open multimodal decision models, 0.8B to 27B, for text, images and video. Decide with probabilities over your own candidates and locate with bounding boxes, in place of generated text. Free API, ONNX, GGUF, vLLM and SGLang; fine-tuning code included.",
     "hist": [
-      [
-        "2026-11-07",
-        904
-      ],
       [
         "2026-11-08",
         904
@@ -1733,17 +1737,17 @@
       [
         "2026-12-12",
         973
+      ],
+      [
+        "2026-12-13",
+        974
       ]
     ],
-    "stars": 973
+    "stars": 974
   },
   "OmniJev/OneJev": {
     "desc": "🚀🚀 A multimodal System One decision model that gives calibrated answers to typed questions about screens, photos, video and text in one forward pass.",
     "hist": [
-      [
-        "2026-11-07",
-        242
-      ],
       [
         "2026-11-08",
         245
@@ -1879,17 +1883,17 @@
       [
         "2026-12-12",
         322
+      ],
+      [
+        "2026-12-13",
+        323
       ]
     ],
-    "stars": 322
+    "stars": 323
   },
   "PPRAMANIK62/yc-jev-bench": {
     "desc": "Can Jev replace an LLM reranker? A benchmark of TypeSafe's Jev vs Claude Haiku and BGE on natural-language search over all 6,245 YC companies, with a live search demo.",
     "hist": [
-      [
-        "2026-11-07",
-        1
-      ],
       [
         "2026-11-08",
         1
@@ -2025,6 +2029,10 @@
       [
         "2026-12-12",
         1
+      ],
+      [
+        "2026-12-13",
+        1
       ]
     ],
     "stars": 1
@@ -2127,17 +2135,17 @@
       [
         "2026-12-12",
         147
+      ],
+      [
+        "2026-12-13",
+        148
       ]
     ],
-    "stars": 147
+    "stars": 148
   },
   "PerryLink/jevcore": {
     "desc": "TypeSafe Jev for DeepSeek Harness, the Model Context Protocol, and plain Node: typed judgments instead of prose, offline by default.",
     "hist": [
-      [
-        "2026-11-07",
-        103
-      ],
       [
         "2026-11-08",
         103
@@ -2273,6 +2281,10 @@
       [
         "2026-12-12",
         110
+      ],
+      [
+        "2026-12-13",
+        110
       ]
     ],
     "stars": 110
@@ -2406,10 +2418,6 @@
   "RomanSlack/jev-drone": {
     "desc": "Camera-only autonomous drone in MuJoCo with a small judgment model (TypeSafe Jev) in the loop at 2.5Hz",
     "hist": [
-      [
-        "2026-11-07",
-        300
-      ],
       [
         "2026-11-08",
         300
@@ -2545,6 +2553,10 @@
       [
         "2026-12-12",
         307
+      ],
+      [
+        "2026-12-13",
+        307
       ]
     ],
     "stars": 307
@@ -2552,10 +2564,6 @@
   "SimpleJev/JevAny": {
     "desc": "Open infrastructure for training, evaluating, and deploying System 1 decision models across language and multimodal backbones.",
     "hist": [
-      [
-        "2026-11-07",
-        134
-      ],
       [
         "2026-11-08",
         134
@@ -2691,17 +2699,17 @@
       [
         "2026-12-12",
         167
+      ],
+      [
+        "2026-12-13",
+        168
       ]
     ],
-    "stars": 167
+    "stars": 168
   },
   "StartLuxLabs/Startlux-Decision": {
     "desc": "Open decision models from 0.8B to 27B: a calibrated probability for every option in one pass, and a short thought only when unsure. Engine for vLLM, llama.cpp and MLX.",
     "hist": [
-      [
-        "2026-11-07",
-        1666
-      ],
       [
         "2026-11-08",
         1680
@@ -2837,17 +2845,17 @@
       [
         "2026-12-12",
         1875
+      ],
+      [
+        "2026-12-13",
+        1874
       ]
     ],
-    "stars": 1875
+    "stars": 1874
   },
   "TauricResearch/TradingAgents": {
     "desc": "TradingAgents: Towards Agentic Finance Research",
     "hist": [
-      [
-        "2026-11-07",
-        121095
-      ],
       [
         "2026-11-08",
         121288
@@ -2983,17 +2991,17 @@
       [
         "2026-12-12",
         126180
+      ],
+      [
+        "2026-12-13",
+        126254
       ]
     ],
-    "stars": 126180
+    "stars": 126254
   },
   "TypeSafeAI/jev-harness": {
     "desc": "A custom coding harness for TypeSafe AI's Jev: an LLM proposes, Jev answers narrow questions, code decides, every step leaves a receipt.",
     "hist": [
-      [
-        "2026-11-07",
-        39
-      ],
       [
         "2026-11-08",
         39
@@ -3128,6 +3136,10 @@
       ],
       [
         "2026-12-12",
+        44
+      ],
+      [
+        "2026-12-13",
         44
       ]
     ],
@@ -3137,10 +3149,6 @@
     "desc": "Claude Code skill: designing typed Noul/Choice/Score questions for Jev / TypeSafe System One. Lessons measured while building jevcut.",
     "hist": [
       [
-        "2026-11-07",
-        0
-      ],
-      [
         "2026-11-08",
         0
       ],
@@ -3274,6 +3282,10 @@
       ],
       [
         "2026-12-12",
+        1
+      ],
+      [
+        "2026-12-13",
         1
       ]
     ],
@@ -3377,6 +3389,10 @@
       [
         "2026-12-12",
         13
+      ],
+      [
+        "2026-12-13",
+        13
       ]
     ],
     "stars": 13
@@ -3384,10 +3400,6 @@
   "WiktorB2004/llama-index-jev": {
     "desc": "LlamaIndex reranker + router powered by TypeSafe Jev - typed scores/choices, cheaper than LLM-as-judge.",
     "hist": [
-      [
-        "2026-11-07",
-        8
-      ],
       [
         "2026-11-08",
         8
@@ -3522,6 +3534,10 @@
       ],
       [
         "2026-12-12",
+        8
+      ],
+      [
+        "2026-12-13",
         8
       ]
     ],
@@ -3531,10 +3547,6 @@
     "desc": "Agent skill for TypeSafe AI's Jev decision model: fit assessment, integration recipes, calibration, multi-Jev, benchmarks",
     "hist": [
       [
-        "2026-11-07",
-        2
-      ],
-      [
         "2026-11-08",
         2
       ],
@@ -3668,6 +3680,10 @@
       ],
       [
         "2026-12-12",
+        2
+      ],
+      [
+        "2026-12-13",
         2
       ]
     ],
@@ -3771,6 +3787,10 @@
       [
         "2026-12-12",
         7
+      ],
+      [
+        "2026-12-13",
+        7
       ]
     ],
     "stars": 7
@@ -3873,6 +3893,10 @@
       [
         "2026-12-12",
         89
+      ],
+      [
+        "2026-12-13",
+        89
       ]
     ],
     "stars": 89
@@ -3971,17 +3995,17 @@
       [
         "2026-12-12",
         38746
+      ],
+      [
+        "2026-12-13",
+        38763
       ]
     ],
-    "stars": 38746
+    "stars": 38763
   },
   "ai-ecoverse/jev-omni.js": {
     "desc": "Jev-Omni multimodal decision classifier in the browser: WebGPU via onnxruntime-web",
     "hist": [
-      [
-        "2026-11-07",
-        2
-      ],
       [
         "2026-11-08",
         2
@@ -4116,6 +4140,10 @@
       ],
       [
         "2026-12-12",
+        2
+      ],
+      [
+        "2026-12-13",
         2
       ]
     ],
@@ -4125,10 +4153,6 @@
     "desc": "Jev RAG (Jev-RAG / JevRAG): open-source local knowledge search with BM25 + Jev reranking, agentic and hybrid retrieval, cited answers, and reproducible benchmarks.",
     "hist": [
       [
-        "2026-11-07",
-        18
-      ],
-      [
         "2026-11-08",
         18
       ],
@@ -4263,6 +4287,10 @@
       [
         "2026-12-12",
         24
+      ],
+      [
+        "2026-12-13",
+        24
       ]
     ],
     "stars": 24
@@ -4270,10 +4298,6 @@
   "cobanov/awesome-jev": {
     "desc": "A curated, source-backed list of projects built with Jev, TypeSafe AI's System One model for typed decisions.",
     "hist": [
-      [
-        "2026-11-07",
-        587
-      ],
       [
         "2026-11-08",
         588
@@ -4409,6 +4433,10 @@
       [
         "2026-12-12",
         603
+      ],
+      [
+        "2026-12-13",
+        603
       ]
     ],
     "stars": 603
@@ -4511,6 +4539,10 @@
       [
         "2026-12-12",
         5
+      ],
+      [
+        "2026-12-13",
+        5
       ]
     ],
     "stars": 5
@@ -4577,6 +4609,10 @@
       [
         "2026-12-12",
         1
+      ],
+      [
+        "2026-12-13",
+        1
       ]
     ],
     "stars": 1
@@ -4584,10 +4620,6 @@
   "ekzhang/openjev-sglang": {
     "desc": "Jev-compatible API endpoint based on open models (prefill-only)",
     "hist": [
-      [
-        "2026-11-07",
-        335
-      ],
       [
         "2026-11-08",
         335
@@ -4722,6 +4754,10 @@
       ],
       [
         "2026-12-12",
+        334
+      ],
+      [
+        "2026-12-13",
         334
       ]
     ],
@@ -4731,10 +4767,6 @@
     "desc": "Reproducible benchmark for measuring Jev reranking quality, latency, and cost in RAG",
     "hist": [
       [
-        "2026-11-07",
-        20
-      ],
-      [
         "2026-11-08",
         20
       ],
@@ -4868,6 +4900,10 @@
       ],
       [
         "2026-12-12",
+        21
+      ],
+      [
+        "2026-12-13",
         21
       ]
     ],
@@ -4877,10 +4913,6 @@
     "desc": "Selective GitHub Issue triage & LLM routing risk-gate with Agent Skill, CLI & local MCP server",
     "hist": [
       [
-        "2026-11-07",
-        1
-      ],
-      [
         "2026-11-08",
         1
       ],
@@ -5014,6 +5046,10 @@
       ],
       [
         "2026-12-12",
+        1
+      ],
+      [
+        "2026-12-13",
         1
       ]
     ],
@@ -5023,10 +5059,6 @@
     "desc": "A source-backed Jev project directory with a reusable Jev-only GitHub review workflow.",
     "hist": [
       [
-        "2026-11-07",
-        235
-      ],
-      [
         "2026-11-08",
         235
       ],
@@ -5160,6 +5192,10 @@
       ],
       [
         "2026-12-12",
+        235
+      ],
+      [
+        "2026-12-13",
         235
       ]
     ],
@@ -5271,6 +5307,10 @@
       [
         "2026-12-12",
         3
+      ],
+      [
+        "2026-12-13",
+        3
       ]
     ],
     "stars": 3
@@ -5373,6 +5413,10 @@
       [
         "2026-12-12",
         369
+      ],
+      [
+        "2026-12-13",
+        369
       ]
     ],
     "stars": 369
@@ -5380,10 +5424,6 @@
   "heyjunpenn/awesome-jev": {
     "desc": "A verified, community-maintained catalog of 997 open-source projects built with Jev.",
     "hist": [
-      [
-        "2026-11-07",
-        1057
-      ],
       [
         "2026-11-08",
         1058
@@ -5519,6 +5559,10 @@
       [
         "2026-12-12",
         1126
+      ],
+      [
+        "2026-12-13",
+        1126
       ]
     ],
     "stars": 1126
@@ -5526,10 +5570,6 @@
   "hotchpotch/jev-reranker": {
     "desc": "Jev-powered relevance filtering and reranking for RAG in Python.",
     "hist": [
-      [
-        "2026-11-07",
-        52
-      ],
       [
         "2026-11-08",
         53
@@ -5665,6 +5705,10 @@
       [
         "2026-12-12",
         60
+      ],
+      [
+        "2026-12-13",
+        60
       ]
     ],
     "stars": 60
@@ -5746,10 +5790,6 @@
   "kydlikebtc/awesome-jev": {
     "desc": "Launch what you built on Jev, TypeSafe AI's System One decision model: a weekly board where makers launch and people vote, over an index of public Jev examples by decision pattern, with source citations, dated link checks and call-site text checks; runtime and performance are not independently tested here. EN/中文, JSON schema, platform matrix.",
     "hist": [
-      [
-        "2026-11-07",
-        599
-      ],
       [
         "2026-11-08",
         599
@@ -5885,6 +5925,10 @@
       [
         "2026-12-12",
         466
+      ],
+      [
+        "2026-12-13",
+        466
       ]
     ],
     "stars": 466
@@ -5892,10 +5936,6 @@
   "libingzheren/Jev-Mem": {
     "desc": "Jev-Mem: System-One Controlled Agentic Memory",
     "hist": [
-      [
-        "2026-11-07",
-        257
-      ],
       [
         "2026-11-08",
         257
@@ -6031,6 +6071,10 @@
       [
         "2026-12-12",
         299
+      ],
+      [
+        "2026-12-13",
+        299
       ]
     ],
     "stars": 299
@@ -6038,10 +6082,6 @@
   "logicrw/awesome-jev-projects": {
     "desc": "Awesome Jev: source-backed open-source ecosystem radar, plain-language project discovery, and automatic GitHub sync",
     "hist": [
-      [
-        "2026-11-07",
-        722
-      ],
       [
         "2026-11-08",
         722
@@ -6177,6 +6217,10 @@
       [
         "2026-12-12",
         752
+      ],
+      [
+        "2026-12-13",
+        752
       ]
     ],
     "stars": 752
@@ -6184,10 +6228,6 @@
   "madisonrickert/jev-permission-gate": {
     "desc": "A Claude Code mod that uses TypeSafe's Jev to decide auto mode tool calls. 2x faster than the built-in classifier on the calls it decides.",
     "hist": [
-      [
-        "2026-11-07",
-        35
-      ],
       [
         "2026-11-08",
         36
@@ -6323,6 +6363,10 @@
       [
         "2026-12-12",
         36
+      ],
+      [
+        "2026-12-13",
+        36
       ]
     ],
     "stars": 36
@@ -6330,10 +6374,6 @@
   "mode-io/vllm-jev": {
     "desc": "Native vLLM serving for Jev decision models",
     "hist": [
-      [
-        "2026-11-07",
-        947
-      ],
       [
         "2026-11-08",
         948
@@ -6469,6 +6509,10 @@
       [
         "2026-12-12",
         1062
+      ],
+      [
+        "2026-12-13",
+        1062
       ]
     ],
     "stars": 1062
@@ -6578,6 +6622,10 @@
       ],
       [
         "2026-12-12",
+        628
+      ],
+      [
+        "2026-12-13",
         628
       ]
     ],
@@ -6689,17 +6737,17 @@
       [
         "2026-12-12",
         20
+      ],
+      [
+        "2026-12-13",
+        19
       ]
     ],
-    "stars": 20
+    "stars": 19
   },
   "shapsider/OmniJev": {
     "desc": "OmniJev — multimodal finite-choice decision interface and MuJoCo embodied workbench: trajectory replays, decision probes, benchmark panels, 60s walkthrough.",
     "hist": [
-      [
-        "2026-11-07",
-        22
-      ],
       [
         "2026-11-08",
         22
@@ -6834,6 +6882,10 @@
       ],
       [
         "2026-12-12",
+        22
+      ],
+      [
+        "2026-12-13",
         22
       ]
     ],
@@ -6843,10 +6895,6 @@
     "desc": "Archived: moved to Spring AI and Spring AI Decision Extensions",
     "hist": [
       [
-        "2026-11-07",
-        64
-      ],
-      [
         "2026-11-08",
         64
       ],
@@ -6980,6 +7028,10 @@
       ],
       [
         "2026-12-12",
+        67
+      ],
+      [
+        "2026-12-13",
         67
       ]
     ],
@@ -6989,10 +7041,6 @@
     "desc": "RLCDAlignBench: 44 alignment-failure detection benchmarks and code for 'Just Ask Jev' (RLCD zero-shot detector of AI alignment failures)",
     "hist": [
       [
-        "2026-11-07",
-        31
-      ],
-      [
         "2026-11-08",
         31
       ],
@@ -7127,6 +7175,10 @@
       [
         "2026-12-12",
         34
+      ],
+      [
+        "2026-12-13",
+        34
       ]
     ],
     "stars": 34
@@ -7134,10 +7186,6 @@
   "tinnel123666888/OmniJev": {
     "desc": "",
     "hist": [
-      [
-        "2026-11-07",
-        176
-      ],
       [
         "2026-11-08",
         176
@@ -7273,6 +7321,10 @@
       [
         "2026-12-12",
         180
+      ],
+      [
+        "2026-12-13",
+        180
       ]
     ],
     "stars": 180
@@ -7280,10 +7332,6 @@
   "typesafe-ai/skills": {
     "desc": "Agent skills for building with TypeSafe's System One API",
     "hist": [
-      [
-        "2026-11-07",
-        2883
-      ],
       [
         "2026-11-08",
         2886
@@ -7419,17 +7467,17 @@
       [
         "2026-12-12",
         2948
+      ],
+      [
+        "2026-12-13",
+        2949
       ]
     ],
-    "stars": 2948
+    "stars": 2949
   },
   "typesafe-ai/system-one-adapter-python": {
     "desc": "Drop-in TypeSafeClient replacement backed by LLM APIs",
     "hist": [
-      [
-        "2026-11-07",
-        408
-      ],
       [
         "2026-11-08",
         408
@@ -7565,6 +7613,10 @@
       [
         "2026-12-12",
         409
+      ],
+      [
+        "2026-12-13",
+        409
       ]
     ],
     "stars": 409
@@ -7572,10 +7624,6 @@
   "typesafe-ai/typesafe-sdk-js": {
     "desc": "The official TypeScript/JavaScript library for the TypeSafe API",
     "hist": [
-      [
-        "2026-11-07",
-        284
-      ],
       [
         "2026-11-08",
         284
@@ -7711,17 +7759,17 @@
       [
         "2026-12-12",
         290
+      ],
+      [
+        "2026-12-13",
+        289
       ]
     ],
-    "stars": 290
+    "stars": 289
   },
   "typesafe-ai/typesafe-sdk-python": {
     "desc": "The official Python library for the TypeSafe API",
     "hist": [
-      [
-        "2026-11-07",
-        309
-      ],
       [
         "2026-11-08",
         309
@@ -7857,6 +7905,10 @@
       [
         "2026-12-12",
         322
+      ],
+      [
+        "2026-12-13",
+        322
       ]
     ],
     "stars": 322
@@ -7864,10 +7916,6 @@
   "v-modal/awesome-jev-tools": {
     "desc": "A curated list of tools  built for Jev — TypeSafe AI's System One model for typed decisions.",
     "hist": [
-      [
-        "2026-11-07",
-        732
-      ],
       [
         "2026-11-08",
         732
@@ -8003,6 +8051,10 @@
       [
         "2026-12-12",
         538
+      ],
+      [
+        "2026-12-13",
+        538
       ]
     ],
     "stars": 538
@@ -8010,10 +8062,6 @@
   "vicfei/awesome-ai-quant": {
     "desc": "The bridge from AI engineering to quantitative finance: trading agents, factor mining with LLMs, decision models in markets, tabular FMs for finance — with the AI-native perspective. 量化金融 × AI Agent. EN/中文.",
     "hist": [
-      [
-        "2026-11-07",
-        0
-      ],
       [
         "2026-11-08",
         0
@@ -8148,6 +8196,10 @@
       ],
       [
         "2026-12-12",
+        3
+      ],
+      [
+        "2026-12-13",
         3
       ]
     ],
@@ -8157,10 +8209,6 @@
     "desc": "v0.1 prototype: one workflow for Jev question design — find → fit → draft → lint → spread → threshold → cascade. Orchestrates upstream community tools by reference; no code copied. EN/中文.",
     "hist": [
       [
-        "2026-11-07",
-        0
-      ],
-      [
         "2026-11-08",
         0
       ],
@@ -8294,6 +8342,10 @@
       ],
       [
         "2026-12-12",
+        0
+      ],
+      [
+        "2026-12-13",
         0
       ]
     ],
@@ -8303,10 +8355,6 @@
     "desc": "Reproducible Chinese RAG reranking benchmark for Jev (TypeSafe System One): nDCG@5 0.546 vs BM25 0.413 on T2Reranking hard negatives; pinned model versions, full logs, Zenodo DOI 10.5281/zenodo.23322277. EN/中文.",
     "hist": [
       [
-        "2026-11-07",
-        0
-      ],
-      [
         "2026-11-08",
         0
       ],
@@ -8440,6 +8488,10 @@
       ],
       [
         "2026-12-12",
+        0
+      ],
+      [
+        "2026-12-13",
         0
       ]
     ],
@@ -8449,10 +8501,6 @@
     "desc": "Train your own tiny Jev (System One decision model) — v0.1: frozen Chinese encoder + decision head trained from scratch, CPU-friendly. Private during build. 从零训练你自己的迷你 Jev。",
     "hist": [
       [
-        "2026-11-07",
-        0
-      ],
-      [
         "2026-11-08",
         0
       ],
@@ -8586,6 +8634,10 @@
       ],
       [
         "2026-12-12",
+        1
+      ],
+      [
+        "2026-12-13",
         1
       ]
     ],
@@ -8604,10 +8656,6 @@
   "virattt/ai-hedge-fund": {
     "desc": "An AI Hedge Fund Team",
     "hist": [
-      [
-        "2026-11-07",
-        64528
-      ],
       [
         "2026-11-08",
         64559
@@ -8743,17 +8791,17 @@
       [
         "2026-12-12",
         65089
+      ],
+      [
+        "2026-12-13",
+        65102
       ]
     ],
-    "stars": 65089
+    "stars": 65102
   },
   "vllm-project/semantic-router": {
     "desc": "An open, programmable decision layer for models and compute.",
     "hist": [
-      [
-        "2026-11-07",
-        6415
-      ],
       [
         "2026-11-08",
         6416
@@ -8889,17 +8937,17 @@
       [
         "2026-12-12",
         6696
+      ],
+      [
+        "2026-12-13",
+        6701
       ]
     ],
-    "stars": 6696
+    "stars": 6701
   },
   "walidboulanouar/awesome-jev-use-cases": {
     "desc": "Awesome list of TypeSafe AI Jev use cases: 74 demos ranked by likes, 150+ GitHub repos, limits, cost and API examples. CC0",
     "hist": [
-      [
-        "2026-11-07",
-        486
-      ],
       [
         "2026-11-08",
         487
@@ -9035,17 +9083,17 @@
       [
         "2026-12-12",
         511
+      ],
+      [
+        "2026-12-13",
+        512
       ]
     ],
-    "stars": 511
+    "stars": 512
   },
   "wjw66/deepseek-harness-jev-pre-compaction": {
     "desc": "A pre-compaction advisor for DeepSeek Harness. Runs before the standard `compaction-basic` backend, using TypeSafe JEV to safely prune low-value tool results from model context. Original session events stay in the append-only log; only the model-visible view is replaced with compact markers or archive pointers to reduce context bloat.",
     "hist": [
-      [
-        "2026-11-07",
-        5
-      ],
       [
         "2026-11-08",
         5
@@ -9181,6 +9229,10 @@
       [
         "2026-12-12",
         6
+      ],
+      [
+        "2026-12-13",
+        6
       ]
     ],
     "stars": 6
@@ -9188,10 +9240,6 @@
   "wuyoscar/jev-skill": {
     "desc": "An awesome collection of Jev use cases, workflows, and agent skills.",
     "hist": [
-      [
-        "2026-11-07",
-        665
-      ],
       [
         "2026-11-08",
         665
@@ -9327,6 +9375,10 @@
       [
         "2026-12-12",
         691
+      ],
+      [
+        "2026-12-13",
+        691
       ]
     ],
     "stars": 691
@@ -9334,10 +9386,6 @@
   "yangyu666/dsh-jev-prune": {
     "desc": "Jev-judged context compaction for DeepSeek Harness: semantic tool-result pruning + deterministic receipt compaction",
     "hist": [
-      [
-        "2026-11-07",
-        7
-      ],
       [
         "2026-11-08",
         7
@@ -9473,6 +9521,10 @@
       [
         "2026-12-12",
         8
+      ],
+      [
+        "2026-12-13",
+        8
       ]
     ],
     "stars": 8
@@ -9480,10 +9532,6 @@
   "yibie/awesome-jev": {
     "desc": "A curated list of public projects, integrations, and discussions built on Jev — TypeSafe AI's System One model for typed decisions.",
     "hist": [
-      [
-        "2026-11-07",
-        2549
-      ],
       [
         "2026-11-08",
         2556
@@ -9619,17 +9667,17 @@
       [
         "2026-12-12",
         2689
+      ],
+      [
+        "2026-12-13",
+        2688
       ]
     ],
-    "stars": 2689
+    "stars": 2688
   },
   "yzfly/awesome-jev-zh": {
     "desc": "Jev / TypeSafe System One 中文精选列表：官方资料、SDK、爆款应用、Agent 工具、开源复现与独立评测，附中文上手指南，每日自动收录 GitHub 热门项目。",
     "hist": [
-      [
-        "2026-11-07",
-        90
-      ],
       [
         "2026-11-08",
         92
@@ -9764,6 +9812,10 @@
       ],
       [
         "2026-12-12",
+        98
+      ],
+      [
+        "2026-12-13",
         98
       ]
     ],
