@@ -36,16 +36,16 @@ Jev 返回的是**类型化答案**——**Choice**（选择）、**Score**（�
 
 | # | 项目 | 星数 | 周增量 |
 |---|---|---:|---:|
-| 1 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,552 | +456 |
-| 2 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65,138 | +59 |
-| 3 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40,179 | +211 |
-| 4 | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,467 | -250 |
-| 5 | [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) | 6,741 | +55 |
-| 6 | [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) | 4,694 | +22 |
-| 7 | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | 2,957 | +13 |
-| 8 | [yibie/awesome-jev](https://github.com/yibie/awesome-jev) | 2,692 | +5 |
-| 9 | [StartLuxLabs/Startlux-Decision](https://github.com/StartLuxLabs/Startlux-Decision) | 1,846 | -27 |
-| 10 | [heyjunpenn/awesome-jev](https://github.com/heyjunpenn/awesome-jev) | 1,119 | -7 |
+| 1 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 126,649 | +469 |
+| 2 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65,151 | +62 |
+| 3 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40,234 | +242 |
+| 4 | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,507 | -239 |
+| 5 | [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) | 6,765 | +69 |
+| 6 | [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) | 4,701 | +26 |
+| 7 | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | 2,957 | +9 |
+| 8 | [yibie/awesome-jev](https://github.com/yibie/awesome-jev) | 2,693 | +4 |
+| 9 | [StartLuxLabs/Startlux-Decision](https://github.com/StartLuxLabs/Startlux-Decision) | 1,837 | -38 |
+| 10 | [heyjunpenn/awesome-jev](https://github.com/heyjunpenn/awesome-jev) | 1,120 | -6 |
 <!-- leaderboard:end -->
 
 ## Jev 是什么
