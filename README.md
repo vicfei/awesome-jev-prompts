@@ -39,15 +39,15 @@ Top 10 of the 70 GitHub projects this list references, by stars — the full ran
 
 | # | Project | Stars | Δ 7d |
 |---|---|---:|---:|
-| 1 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 128,074 | +747 |
-| 2 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65,356 | +82 |
-| 3 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 45,066 | +1,418 |
-| 4 | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,852 | +113 |
-| 5 | [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) | 7,069 | +154 |
-| 6 | [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) | 4,865 | +45 |
+| 1 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 128,172 | +763 |
+| 2 | [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | 65,387 | +103 |
+| 3 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 45,116 | +1,286 |
+| 4 | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 38,863 | +102 |
+| 5 | [vllm-project/semantic-router](https://github.com/vllm-project/semantic-router) | 7,094 | +154 |
+| 6 | [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) | 4,906 | +78 |
 | 7 | [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | 2,961 | +5 |
-| 8 | [yibie/awesome-jev](https://github.com/yibie/awesome-jev) | 2,709 | +6 |
-| 9 | [StartLuxLabs/Startlux-Decision](https://github.com/StartLuxLabs/Startlux-Decision) | 1,844 | +21 |
+| 8 | [yibie/awesome-jev](https://github.com/yibie/awesome-jev) | 2,709 | +4 |
+| 9 | [StartLuxLabs/Startlux-Decision](https://github.com/StartLuxLabs/Startlux-Decision) | 1,844 | +14 |
 | 10 | [heyjunpenn/awesome-jev](https://github.com/heyjunpenn/awesome-jev) | 1,124 | +2 |
 <!-- leaderboard:end -->
 
@@ -476,5 +476,5 @@ Found a pattern that works, or an anti-pattern that bit you? PRs and issues welc
 **Disclaimer:** this is an independent community resource. It is not affiliated with or endorsed by TypeSafe AI. Facts (pricing, limits, behavior) are cited from public sources and can change — always verify against the [official docs](https://docs.typesafe.ai/).
 
 <!-- last-checked:start -->
-*Last checked: 2026-12-31*
+*Last checked: 2027-01-01*
 <!-- last-checked:end -->
